@@ -1,5 +1,5 @@
 import { defineConfig, globalIgnores } from 'eslint/config';
-import { nodeConfig, setDirectoryConfigs, testingConfig } from 'eslint-config-brightspace';
+import { nodeConfig, setDirectoryConfigs } from 'eslint-config-brightspace';
 
 export default defineConfig([
 	setDirectoryConfigs([
@@ -20,7 +20,5 @@ export default defineConfig([
 			'coverage',
 			'!packages/node_modules/',
 		]),
-	], {
-		'packages/node_modules/*/{spec,test}': testingConfig,
-	})
+	])
 ]);
