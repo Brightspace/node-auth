@@ -22,8 +22,8 @@
     "test": "npm run check-style && npm run check-deps && npm run test-all"
   },
   "dependencies": {
-    "jose": "^6.0.11",
-    "jwk-allowed-algorithms": "^1.0.0"
+    "jose": "^6.2.18",
+    "jwk-allowed-algorithms": "^1.0.1"
   },
   "devDependencies": {
     "c8": "^12.0.0",
