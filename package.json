@@ -19,8 +19,7 @@
     "check-deps": "./bin/set-dependencies.js --dry-run",
     "check-style": "eslint .",
     "test-all": "./bin/test-all.sh",
-    "pretest": "npm run check-style",
-    "test": "npm run check-deps && npm run test-all"
+    "test": "npm run check-style && npm run check-deps && npm run test-all"
   },
   "dependencies": {
     "jose": "^6.0.11",
