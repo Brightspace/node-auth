@@ -19,21 +19,19 @@
     "check-deps": "./bin/set-dependencies.js --dry-run",
     "check-style": "eslint .",
     "test-all": "./bin/test-all.sh",
-    "pretest": "npm run check-style",
-    "test": "npm run check-deps && npm run test-all"
+    "test": "npm run check-style && npm run check-deps && npm run test-all"
   },
   "dependencies": {
-    "jose": "^6.0.11",
-    "jwk-allowed-algorithms": "^1.0.0"
+    "jose": "^6.2.18",
+    "jwk-allowed-algorithms": "^1.0.1"
   },
   "devDependencies": {
-    "c8": "^11.0.0",
-    "chai": "^4.1.1",
-    "chai-as-promised": "^7.1.1",
-    "eslint": "^9.26.0",
-    "eslint-config-brightspace": "^2.7.2",
-    "mocha": "^11.1.0",
-    "sinon": "^20.0.0",
+    "c8": "^12.0.0",
+    "chai": "^6.3.0",
+    "chai-as-promised": "^8.0.2",
+    "eslint": "^10.15.0",
+    "eslint-config-brightspace": "^4.1.0",
+    "sinon": "^22.1.0",
     "undici": "^8.5.0"
   }
 }
